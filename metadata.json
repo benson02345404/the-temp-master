@@ -1,0 +1,8 @@
+{
+  "name": "VectorAI - PDF to Vector Automation",
+  "description": "A high-performance dashboard for managing PDF-to-Vector conversion pipelines with AI-powered OCR and layout reconstruction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
